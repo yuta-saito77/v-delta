@@ -1,5 +1,10 @@
 {
   "notes": "13.11",
-  "pending": [],
+  "pending": [
+    {
+      "discord": "【新ビルド検知】AP・PC版\nundefined → 1559405B13B67E2B\n追加 4 / 削除 1 / 変更 58",
+      "x": "【V-Delta｜新ビルド検知】VALORANT AP・PC版の配信情報が更新されました。\n追加 4 / 削除 1 / 変更 58\n変更内容・プレイ開始時刻は未確認です。"
+    }
+  ],
   "connectionTestQueued": true
 }
